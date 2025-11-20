@@ -1,0 +1,25 @@
+10
+I apple CHAR
+I a INT
+I banana CHAR
+I cherry CHAR
+I date CHAR
+I b FLOAT
+I elderberry CHAR
+I fig CHAR
+I grape CHAR
+I honeydew CHAR
+I c DOUBLE
+I kiwi CHAR
+I d INT
+I lemon CHAR
+I rambutan CHAR
+S
+I zx DOUBLE
+I sapodilla CHAR
+I xy FLOAT
+I soursop CHAR
+I tamarind CHAR
+I whitecurrant CHAR
+I rp STRING
+Q
